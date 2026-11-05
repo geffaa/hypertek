@@ -335,12 +335,6 @@ function DetailPage({ data }) {
           HOW
         </div>
         <div className="relative w-full max-w-[1080px] mx-auto px-6 md:px-12">
-          <motion.div variants={fadeUp} custom={0} initial="hidden"
-            whileInView="visible" viewport={{ once: true, amount: 0.2 }} className="mb-16">
-            <h2 className="font-goldman uppercase text-3xl md:text-4xl xl:text-5xl" style={{ textShadow: `0 0 50px ${glow}` }}>
-              {data.howItWorksTitle || `How ${data.heading} Works`}
-            </h2>
-          </motion.div>
           <div className="flex flex-col gap-0">
             {data.howItWorks.map((item, i) => (
               <motion.div key={item.num} variants={fadeUp} custom={i * 0.8} initial="hidden"

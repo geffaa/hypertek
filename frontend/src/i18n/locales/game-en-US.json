@@ -11,10 +11,9 @@
         "Hyper Racing is planned as a competitive platform. Top performers may be able to enter ranked events and tournaments with in-game rewards on the line. Whether you are chasing leaderboard glory or building a racing empire, everything you do in Hyper Racing may move you forward.",
         "In the planned games under development, you may be able to:\n• Upgrade your race vehicles from nose to tail\n• Gain and level up your pit crew\n• Acquire a pit manager who matches your racing philosophy\n• Take your skills beyond the track, with a racing garage that doubles as the hangar of your personal spaceship\n• Carry the abilities you develop into space combat across Hyper Quest and Overlord of the 7 Realms"
       ],
-      "introClose": "Read on to discover how the proposed game is planned to work, the in-game rewards it may offer, and how your racing career could fuel an entire universe of progression. All subject to the games being finalised and to the final game rules.",
+      "introClose": "Read on to discover how the proposed Hyper Tek Racing games that are in development are planned to work, the in-game rewards they may offer, and how your racing career could fuel an entire universe of progression. The overview is below, subject to the games being finalised and to the final game rules.",
       "calloutLine1": "Race to Improve. Improve to Upgrade.",
       "calloutLine2": "Upgrade to Dominate.",
-      "howItWorksTitle": "How the Proposed Hyper Tek Racing Games that are in development are planned to work: the overview is below, subject to games being finalised and final game rules.",
       "howItWorks": [
         {
           "num": "01",
@@ -123,11 +122,10 @@
         "Hyper Quest is a proposed open-world space adventure where you may command your own fully upgradable spaceship, the Quest Racer, across a vast and dangerous galaxy. You left your home civilisation years ago in search of power and fame. Now the entire universe is your playground, and every quest you complete may bring you closer to galactic dominance, subject to final game development and game rules.",
         "Hyper Quest is planned as more than a game: complete quests, conquer challenges, and collect in-game rewards. From quick missions that take minutes to epic multi-day expeditions, the harder the challenge, the bigger the in-game reward may be, subject to final game development and game rules.",
         "In the planned game you may be able to upgrade your spaceship from hull to cockpit, arm it with devastating weapons systems, and acquire specialists who stack powerful bonuses onto your ship's performance and power level. Proposed activities include mining asteroids, hauling dangerous cargo, hunting hidden treasures, tracking high-value targets, or becoming a mercenary. How you rule the universe is planned to be your choice, subject to final game development and game rules.",
-        "Everything you build in Hyper Quest is planned to feed into Hyper Racing and Overlord of the 7 Realms. One universe, seamless progression, unlimited potential. Read on to discover how the proposed questing may work, what in-game rewards you may gain, and how you and your spaceship may become the most feared vessel in the galaxy, all subject to final game development and game rules."
+        "Everything you build in Hyper Quest is planned to feed into Hyper Racing and Overlord of the 7 Realms. One universe, seamless progression, unlimited potential."
       ],
       "calloutLine1": "Quest to Gain. Gain to Upgrade.",
       "calloutLine2": "Upgrade to Conquer.",
-      "howItWorksTitle": "How the Proposed Hyper Quests May Work, Subject to Final Game Development and Game Rules",
       "howItWorks": [
         {
           "num": "01",
@@ -238,7 +236,8 @@
           "q": "Can I play as a villain?",
           "a": "That is proposed. You may be able to go undercover, track high-value targets, smuggle dangerous cargo, or raid other players. There is no single planned path to dominance, and every decision may shape your reputation."
         }
-      ]
+      ],
+      "introClose": "Read on to discover how the proposed Hyper Quests that are in development may work, the in-game rewards they may offer, and how you and your spaceship may become the most feared vessel in the galaxy. The overview is below, subject to final game development and game rules."
     },
     "overlord": {
       "label": "OVERLORD",
@@ -248,11 +247,10 @@
         "Overlord of the 7 Realms is a proposed tri-level battle strategy game, in development. In the planned story you venture through a portal into a parallel universe and crash-land on a hostile alien planet. Your ship is wrecked, your systems are failing, and the planet's creatures are already closing in. Survival is just the beginning. Dominance is the goal.",
         "In the planned game you may be able to rebuild your ship from the wreckage up, clone and train armies in your onboard labs, and tame the planet's wildlife to create mounted cavalry. The proposed fight takes place across three battle dimensions: ground-to-ground combat against monsters and rival players, ground-to-space assaults on orbital or ground targets, and space-to-space warfare aboard the massive Battle Ring that orbits the planet.",
         "Like Hyper Racing and Hyper Quest, Overlord is planned to feature real-time VR interaction and in-game rewards for completing events, quests, and proposed fortnightly invasions by the fearsome Hammerongs, the most powerful alien species in the story. Every fortnight, they are planned to arrive to strip-mine the planet, and every fortnight, brave players may be able to challenge them for in-game bonuses and legendary in-game rewards.",
-        "You may be able to upgrade your spaceship, arm it with weapons, acquire specialists who amplify your power level, and forge alliances to control entire regions. What you build is planned to connect to Hyper Racing and Hyper Quest through the shared Hyper Tek ecosystem. One universe, three planned games, unlimited warfare. Read on to discover how the proposed battle system may work and why Overlord could change everything, all subject to final development and game rules."
+        "You may be able to upgrade your spaceship, arm it with weapons, acquire specialists who amplify your power level, and forge alliances to control entire regions. What you build is planned to connect to Hyper Racing and Hyper Quest through the shared Hyper Tek ecosystem. One universe, three planned games, unlimited warfare."
       ],
       "calloutLine1": "Survival is Just the Beginning.",
       "calloutLine2": "Dominance is the Goal.",
-      "howItWorksTitle": "The Proposed Tri-Level Battle System; Three Dimensions of War",
       "howItWorks": [
         {
           "num": "01",
@@ -388,7 +386,8 @@
           "q": "Can I explore the planet's surface?",
           "a": "That is planned. The proposed planet has hidden in-game rewards, artefacts, in-game resources, and dangerous wildlife to tame, with alien creatures and monsters to battle, and strategic advantages to discover that may strengthen your campaign, subject to final development and game rules."
         }
-      ]
+      ],
+      "introClose": "Read on to discover how the proposed battle system of Overlord that is in development may work, the in-game rewards it may offer, and why Overlord could change everything. The overview is below, subject to the games being finalised and to the final game rules."
     }
   },
   "overlord": {

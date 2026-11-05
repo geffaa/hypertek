@@ -328,9 +328,6 @@ function DetailContent({ data }) {
       {data.howItWorks && (
         <section className="relative py-24" style={{ background: "rgba(6,6,20,0.6)", borderTop: "1px solid rgba(255,255,255,0.05)", borderBottom: "1px solid rgba(255,255,255,0.05)" }}>
           <div className="relative w-full max-w-[1080px] mx-auto px-6 md:px-12">
-            <motion.div variants={fadeUp} custom={0} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.2 }} className="mb-16">
-              <h2 className="font-goldman uppercase text-3xl md:text-4xl xl:text-5xl" style={{ textShadow: `0 0 50px ${glow}` }}>{data.howItWorksTitle || `How ${data.heading} Works`}</h2>
-            </motion.div>
             <div className="flex flex-col gap-0">
               {data.howItWorks.map((item, i) => (
                 <motion.div key={item.num} variants={fadeUp} custom={i * 0.8} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.2 }} className="relative flex gap-8 md:gap-14 pb-16 last:pb-0">

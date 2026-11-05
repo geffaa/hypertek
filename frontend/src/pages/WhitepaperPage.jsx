@@ -471,7 +471,7 @@ export default function WhitepaperPage() {
             <Card className="mb-6">
               <h3 className="font-semibold text-white mb-4">The Item Loyalty Program</h3>
               <p className="text-white/60 text-sm leading-relaxed mb-4">
-                Each eligible item has its own <strong className="text-white">Item Reserve</strong>, an allocation held in an on-chain escrow and set aside as a percentage of the item's sales. The owner may trade the item in at any time: the item is surrendered and recycled back into the game, and the owner receives an amount set by the Tiered Loyalty Return Schedule. The amount returned is always less than the amount allocated, so this is a product feature, not an investment.
+                Each eligible item has its own <strong className="text-white">Item Reserve</strong>, an allocation held in an on-chain escrow and set aside as a percentage of the item's sales. The owner may trade the item in at any time: the item is surrendered and recycled back into the game, and the owner receives an amount set by the Tiered Loyalty Return Schedule. The amount returned is always less than the amount allocated, so this is a product recycling feature, and not a proposed investment strategy.
               </p>
               <div className="grid sm:grid-cols-2 gap-4">
                 <div>

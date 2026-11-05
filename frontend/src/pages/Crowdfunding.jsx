@@ -14,6 +14,9 @@ import {
   Rocket,
   Glasses,
   Cpu,
+  Palette,
+  Layers,
+  Boxes,
   ArrowRight,
   Lock,
   LockOpen,
@@ -24,7 +27,7 @@ import CrowdfundingPackages from "../Components/home/PopularCollections";
 import ComingSoonModal from "../Components/Common/ComingSoonModal";
 
 
-// ── 11 Milestones (same content as Crowdfunding.jsx) ──
+// ── 14 Milestones (same content as Crowdfunding.jsx) ──
 const ROADMAP_HEADING = "The Milestones of the Hyper Tek Roadmap";
 const MILESTONES = [
   {
@@ -47,6 +50,26 @@ const MILESTONES = [
   },
   {
     num: 3,
+    title: "Characters and Vehicles Designed",
+    Icon: Palette,
+    bullets: [
+      { text: "14 playable characters designed across 7 species, male and female" },
+      { text: "Main spaceship and multiple racing vehicles modelled in 3D" },
+      { text: "Around 30 specialist characters created" },
+    ],
+  },
+  {
+    num: 4,
+    title: "Technology and Fair-Play Design",
+    Icon: Layers,
+    bullets: [
+      { text: "Unreal Engine 5 and cloud infrastructure selected for the planned games" },
+      { text: "Fair-play design framework established" },
+      { text: "Over two years of development, prototypes and content" },
+    ],
+  },
+  {
+    num: 5,
     title: "Website and Marketplace Foundation",
     Icon: Store,
     bullets: [
@@ -56,7 +79,17 @@ const MILESTONES = [
     ],
   },
   {
-    num: 4,
+    num: 6,
+    title: "Item System and Smart Contracts",
+    Icon: Boxes,
+    bullets: [
+      { text: "NFA, NFC and NFT item system built" },
+      { text: "Marketplace and item contracts deployed on the Base network" },
+      { text: "Programmatic Trade-In Value escrow contract developed" },
+    ],
+  },
+  {
+    num: 7,
     title: "Project Launch",
     Icon: ShoppingCart,
     current: true,
@@ -68,7 +101,7 @@ const MILESTONES = [
     ],
   },
   {
-    num: 5,
+    num: 8,
     title: "Early Access Closes",
     Icon: HandCoins,
     intro: "After the Project Launch, the early-access release of limited-edition items is planned to close.",
@@ -78,7 +111,7 @@ const MILESTONES = [
     ],
   },
   {
-    num: 6,
+    num: 9,
     title: "Game Development Accelerates",
     Icon: Gauge,
     bullets: [
@@ -88,31 +121,31 @@ const MILESTONES = [
     ],
   },
   {
-    num: 7,
+    num: 10,
     title: "Alpha Deployment",
     Icon: ScanSearch,
     intro: "Alpha testing is planned to focus on the game mechanics and the core gameplay loop, examining each element so it functions smoothly and engages players. Developers may share content with the team for feedback, allowing adjustments before moving closer to a final release.",
   },
   {
-    num: 8,
+    num: 11,
     title: "Beta Deployment",
     Icon: Users,
     intro: "Closed and Open Beta phases are planned, which may include a selected group of users who have signed up to participate. Participants may be able to try in-game content designed for this testing phase and give feedback on new features.",
   },
   {
-    num: 9,
+    num: 12,
     title: "Systems Live – Official Launch",
     Icon: Rocket,
     intro: "If the games reach launch, an official launch is planned through a media countdown, shaped by player feedback and aimed at the mainstream market.",
   },
   {
-    num: 10,
+    num: 13,
     title: "VR Integration Release",
     Icon: Glasses,
     intro: "A planned VR Integration release, designed with input and suggestions from our players at each stage of development, aiming for an immersive experience that reflects our gaming community and the vision for the Project.",
   },
   {
-    num: 11,
+    num: 14,
     title: "GETs System Manufacture & Release",
     Icon: Cpu,
     intro: "The GETs system is planned to progress toward manufacturing and release phases. For more detail, read our White Paper.",
