@@ -53,7 +53,7 @@ export const otherPoliciesData = {
 
   lawEnforcement: {
     lastUpdated: "18.03.2026",
-    intro: `These guidelines are provided for use when seeking information from or asking that action be taken by Hyper Tek or Head Tech P/L ("Hyper Tek") in connection with users of Hyper Tek's products or services or items listed on Hyper Tek's website (hypertek.io or hypertek100.com). Hyper Tek respects the rules and laws of the jurisdictions in which it operates, as well as the privacy and rights of its users. Accordingly, Hyper Tek provides information or takes action only in response to government or law enforcement requests and only when we reasonably believe that we are legally required to do so.`,
+    intro: `These guidelines are provided for use when seeking information from or asking that action be taken by Hyper Tek or Head Tech P/L ("Hyper Tek") in connection with users of Hyper Tek's products or services or items listed on Hyper Tek's website (hypertek100.com). Hyper Tek respects the rules and laws of the jurisdictions in which it operates, as well as the privacy and rights of its users. Accordingly, Hyper Tek provides information or takes action only in response to government or law enforcement requests and only when we reasonably believe that we are legally required to do so.`,
     sections: [
       {
         id: "le-s1", title: "Stolen Property",

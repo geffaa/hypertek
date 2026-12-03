@@ -182,6 +182,7 @@ function AppWrapper() {
             <Route path="/join-waitlist" element={<WaitlistForm />} />
             <Route path="/whitepapers" element={<WhitepaperPage />} />
             <Route path="/terms" element={<TermsPage />} />
+            <Route path="/privacy" element={<TermsPage key="privacy" />} />
             <Route path="/market-place" element={<MarketPlace />} />
             <Route path="/collections" element={<CategoryMarketplace />} />
             <Route path="/collections/:category" element={<CategoryMarketplace />} />

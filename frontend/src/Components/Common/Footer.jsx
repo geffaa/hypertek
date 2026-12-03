@@ -64,11 +64,25 @@ function Footer() {
               {t(item.tKey)}
             </Link>
           ))}
+          <Link to="/privacy" onClick={() => window.scrollTo(0, 0)} className="hover:text-white transition-colors duration-200">
+            Privacy Policy
+          </Link>
         </nav>
 
         {/* Copyright */}
         <p className="text-white/50 text-xs tracking-wide">
           @ {currentYear}. {t("footer.allRightsReserved")}
+        </p>
+
+        {/* Legal entity, exactly as on the Delaware Certificate of Formation */}
+        <p className="text-white/50 text-xs text-center px-4">
+          Hyper Tek 100 LLC, a Delaware limited liability company (File Number 10711847)
+          <br />
+          501 Silverside Road, Suite 105, Wilmington, DE 19809, USA
+        </p>
+        <p className="text-white/50 text-xs text-center px-4 max-w-2xl">
+          Our services are primarily intended for customers in the United States.
+          Card payments for packages and merchandise are planned and not yet available.
         </p>
 
       </div>

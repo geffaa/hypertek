@@ -35,7 +35,7 @@ async function sendKycEmail(toEmail, status, failReason) {
         <h2 style="color:#4ade80;margin-bottom:8px">Identity Verified</h2>
         <p style="color:#aaa;margin-bottom:24px">Your identity has been successfully verified on HyperTek.</p>
         <p style="color:#ccc">You can now cash out your Hyper Bucks at any time by visiting your dashboard.</p>
-        <a href="${process.env.FRONTEND_URL || "https://hyper-tek.com"}/dashboard/topup"
+        <a href="${process.env.FRONTEND_URL || "https://hypertek100.com"}/dashboard/topup"
            style="display:inline-block;margin-top:24px;padding:12px 24px;background:#002AA8;color:#fff;border-radius:8px;text-decoration:none;font-weight:600">
           Go to Hyper Bucks
         </a>
@@ -47,7 +47,7 @@ async function sendKycEmail(toEmail, status, failReason) {
         <p style="color:#aaa;margin-bottom:24px">Unfortunately your identity verification was not approved.</p>
         ${failReason ? `<p style="color:#ccc;background:#1a1a1a;padding:12px;border-radius:8px;font-size:14px">Reason: ${failReason}</p>` : ""}
         <p style="color:#ccc;margin-top:16px">Please try again with a valid government-issued ID. Make sure the document is clear, not expired, and the selfie matches.</p>
-        <a href="${process.env.FRONTEND_URL || "https://hyper-tek.com"}/dashboard/topup"
+        <a href="${process.env.FRONTEND_URL || "https://hypertek100.com"}/dashboard/topup"
            style="display:inline-block;margin-top:24px;padding:12px 24px;background:#002AA8;color:#fff;border-radius:8px;text-decoration:none;font-weight:600">
           Try Again
         </a>

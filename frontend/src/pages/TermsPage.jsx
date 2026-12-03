@@ -100,7 +100,9 @@ function RenderBlock({ block }) {
 export default function TermsPage() {
   const { t } = useTranslation();
   const DOCUMENTS = DOCUMENT_DATA.map(d => ({ ...d, label: t(`terms.docs.${d.key}`) }));
-  const [activeDoc, setActiveDoc] = useState("tos");
+  const [activeDoc, setActiveDoc] = useState(() =>
+    window.location.pathname === "/privacy" ? "privacy" : "tos"
+  );
   const [activeSection, setActiveSection] = useState("");
   const [tocOpen, setTocOpen] = useState(false);
 

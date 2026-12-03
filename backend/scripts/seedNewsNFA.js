@@ -46,7 +46,7 @@ Want to go even further? Create your own NFT and list it on the marketplace. You
 
 Most digital assets lose value the moment you buy them. Hyper Tek took a different approach. The buy-back floor increases with every resale. The platform is designed so that holding a Hyper Tek artwork is never a losing position.
 
-Visit www.hypertek.com now to browse, buy, or create your own Non-Fungible Digital Artwork. Back the project. Own the future. Be an early supporter and own artworks that are guaranteed to hold and grow in value. This is your chance to be part of something truly unique.
+Visit www.hypertek100.com now to browse, buy, or create your own Non-Fungible Digital Artwork. Back the project. Own the future. Be an early supporter and own artworks that are guaranteed to hold and grow in value. This is your chance to be part of something truly unique.
 
 One Universe. Three Games. Guaranteed Value. The Future of Digital Ownership Starts with Hyper Tek.`,
   image: "/uploads/news/loading_game.png",
