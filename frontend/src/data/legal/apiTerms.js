@@ -94,8 +94,8 @@ export const apiTermsData = {
     {
       id: "api-s10", title: "Section 10. General",
       content: [
-        { type: "bold-p", label: "10.1 Governing Law.", text: `These Terms will be governed by and construed in accordance with the laws of Australia. The exclusive jurisdiction for all Disputes will be in the courts located in Australia.` },
-        { type: "bold-p", label: "10.2 Dispute Resolution.", text: `You and Hyper Tek must first attempt in good faith to resolve any Disputes informally for at least sixty (60) days. If not resolved, any Dispute will be resolved by binding, individual arbitration administered by VCAT. The arbitration shall be conducted in English, and the place of arbitration shall be Melbourne, Australia.` },
+        { type: "bold-p", label: "10.1 Governing Law.", text: `These Terms will be governed by and construed in accordance with the laws of the State of Delaware, without regard to conflict-of-law rules. Any Dispute that is not subject to arbitration will be resolved exclusively in the state or federal courts located in New Castle County, Delaware.` },
+        { type: "bold-p", label: "10.2 Dispute Resolution.", text: `You and Hyper Tek must first attempt in good faith to resolve any Disputes informally for at least sixty (60) days. If not resolved, any Dispute will be resolved by binding, individual arbitration administered by JAMS. The arbitration shall be conducted in English, and the place of arbitration shall be New Castle County, Delaware, USA.` },
         { type: "bold-p", label: "10.3 Entire Agreement.", text: `These Terms constitute the entire and exclusive understanding and agreement between Hyper Tek and you regarding the Hyper Tek APIs.` },
       ],
     },
