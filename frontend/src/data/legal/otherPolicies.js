@@ -1,7 +1,7 @@
 export const otherPoliciesData = {
   copyright: {
     lastUpdated: "18.03.2026",
-    intro: `Hyper Tek takes the rights of intellectual property owners seriously. If you are a copyright holder, or their agent, and believe that content on Hyper Tek infringes your copyright, you can submit a claim through info@hypertek100.com. You may also send an infringement claim to our designated agent at: Hyper Tek or Head Tech P/L, MWL Fairway Group Level 5/574 St Kilda Road, Melbourne VIC 3004.`,
+    intro: `Hyper Tek takes the rights of intellectual property owners seriously. If you are a copyright holder, or their agent, and believe that content on Hyper Tek infringes your copyright, you can submit a claim through info@hypertek100.com. You may also send an infringement claim to our designated agent at: Hyper Tek, MWL Fairway Group Level 5/574 St Kilda Road, Melbourne VIC 3004.`,
     sections: [
       {
         id: "cp-s1", title: "Copyright Infringement Notices",
@@ -53,7 +53,7 @@ export const otherPoliciesData = {
 
   lawEnforcement: {
     lastUpdated: "18.03.2026",
-    intro: `These guidelines are provided for use when seeking information from or asking that action be taken by Hyper Tek or Head Tech P/L ("Hyper Tek") in connection with users of Hyper Tek's products or services or items listed on Hyper Tek's website (hypertek100.com). Hyper Tek respects the rules and laws of the jurisdictions in which it operates, as well as the privacy and rights of its users. Accordingly, Hyper Tek provides information or takes action only in response to government or law enforcement requests and only when we reasonably believe that we are legally required to do so.`,
+    intro: `These guidelines are provided for use when seeking information from or asking that action be taken by Hyper Tek ("Hyper Tek") in connection with users of Hyper Tek's products or services or items listed on Hyper Tek's website (hypertek100.com). Hyper Tek respects the rules and laws of the jurisdictions in which it operates, as well as the privacy and rights of its users. Accordingly, Hyper Tek provides information or takes action only in response to government or law enforcement requests and only when we reasonably believe that we are legally required to do so.`,
     sections: [
       {
         id: "le-s1", title: "Stolen Property",
@@ -66,7 +66,7 @@ export const otherPoliciesData = {
         id: "le-s2", title: "Requests for Information",
         content: [
           { type: "p", text: `To obtain information from Hyper Tek, government and law enforcement officials must provide legal process appropriate for the type of information sought, such as a subpoena, court order, or a warrant. Hyper Tek can provide information in so far as Hyper Tek still possesses the requested information pursuant to its data retention policies.` },
-          { type: "p", text: `Questions and Legal Process can be sent to: info@hypertek100.com or by mail to Hyper Tek or Head Tech P/L, Attention: Legal Department, MWL Fairway Group Level 5/574 St Kilda Road, Melbourne VIC 3004.` },
+          { type: "p", text: `Questions and Legal Process can be sent to: info@hypertek100.com or by mail to Hyper Tek, Attention: Legal Department, MWL Fairway Group Level 5/574 St Kilda Road, Melbourne VIC 3004.` },
           { type: "p", text: "Each request must include contact information for the authorised official:" },
           { type: "list", items: [
             "Requesting agency name",
