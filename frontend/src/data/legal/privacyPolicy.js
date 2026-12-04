@@ -1,6 +1,6 @@
 export const privacyPolicyData = {
-  lastUpdated: "20.03.2026",
-  intro: `Hyper Tek ("Hyper Tek," "us," "we," or "our") provides the Hyper Tek platform (located at hypertek100.com) to allow users to buy and sell digital items using Non-Fungible Articles/Non-Fungible Collectables ("NFAs/NFCs"), and access other online and offline offerings, including mobile applications and the blockchain currency management software that is downloadable from our website (the "Hyper Tek Wallet"), and the Hyper Tek Rewards Program ("Rewards Program"), collectively the "Services". This Privacy Policy is designed to help you understand how we collect, use, process, and share your personal information, and to help you understand and exercise your privacy rights. For the purposes of this Privacy Policy, "Personal Data" means information that relates to an identified or identifiable natural person.`,
+  lastUpdated: "04.12.2026",
+  intro: `Hyper Tek ("Hyper Tek," "us," "we," or "our") operates the website at hypertek100.com and related online and offline offerings, including our games, marketplace, news, accounts, waitlist, wallet features and the sale of digital and physical products (collectively, the "Services"). This Privacy Policy applies to everyone who visits or uses the Services, whether you are browsing, signing up, contacting us or making a purchase. It is designed to help you understand how we collect, use, process, and share your personal information, and to help you understand and exercise your privacy rights. For the purposes of this Privacy Policy, "Personal Data" means information that relates to an identified or identifiable natural person.`,
   sections: [
     {
       id: "pp-s1", title: "1. Scope",
@@ -16,7 +16,10 @@ export const privacyPolicyData = {
         { type: "subsection", title: "A. Information You Provide to Us Directly", content: [
           { type: "list", items: [
             "Contact information: first and last name, email address, phone number or other information",
-            "Crypto Wallet information: existing cryptocurrency wallet or Hyper Tek Wallet details for buying and selling NFAs/NFCs",
+            "Account information: username, login details, profile and preferences",
+            "Order information: purchases of packages, merchandise or other products, including billing and delivery details",
+            "Payment information: where card payments are offered, your card details are collected and processed by our payment processor",
+            "Crypto Wallet information: existing cryptocurrency wallet or Hyper Tek Wallet details used for digital item transactions",
             "Transactional information: blockchain transaction history and information relating to your purchases or sales",
             "Financial information: virtual currency or wallet account balances, royalties, fees, sales prices, and associated details",
             "Listing application: project name, contact details, artwork ownership status, collection details",
@@ -77,7 +80,7 @@ export const privacyPolicyData = {
           { type: "p", text: `We may use personal information to tailor and provide you with content and advertisements, including through email campaigns, custom audiences advertising, and "interest-based" or "personalised advertising."` },
         ]},
         { type: "subsection", title: "D. Other Purposes", content: [
-          { type: "bold-p", label: "NFA/NFC-related Information.", text: `Your personal information, user information, and related electronic wallet address may be shared with and/or sold to third parties, made publicly visible and/or appear as part of any applicable blockchain network when you engage in NFA/NFC sales, activities and/or transactions through the services.` },
+          { type: "bold-p", label: "Blockchain Information.", text: `Your personal information, user information, and related electronic wallet address may be shared with and/or sold to third parties, made publicly visible and/or appear as part of any applicable blockchain network when you carry out blockchain-based transactions, such as buying or selling digital items, through the Services.` },
         ]},
       ],
     },
@@ -87,7 +90,7 @@ export const privacyPolicyData = {
         { type: "subsection", title: "A. Disclosures to Provide our Services", content: [
           { type: "list", items: [
             "Service Providers: third-party service providers for IT support, user authentication, hosting, payment processing, customer service",
-            "Business Partners: business partners to provide you with products or services, or NFA/NFC creators who may offer you rewards",
+            "Business Partners: business partners to provide you with products or services, or creators who may offer you rewards",
             "Other Users/Website Visitors: public profile and User Content sharing",
             "APIs/SDKs: third-party APIs and SDKs as part of our Services functionality",
             "Affiliates and Delegates: affiliates and delegates including banks, accountants, auditors and lawyers",
@@ -177,7 +180,7 @@ export const privacyPolicyData = {
     },
     {
       id: "pp-s14", title: "14. How to Contact the Appropriate Authority",
-      content: [{ type: "p", text: `Should you wish to report a complaint or if you feel that Hyper Tek has not addressed your concern in a satisfactory manner you may contact the VCAT at Home | VCAT.` }],
+      content: [{ type: "p", text: `Should you wish to report a complaint or if you feel that Hyper Tek has not addressed your concern in a satisfactory manner you may contact the data protection or consumer protection authority where you live.` }],
     },
   ],
 };

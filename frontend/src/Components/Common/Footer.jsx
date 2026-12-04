@@ -74,9 +74,9 @@ function Footer() {
           @ {currentYear}. {t("footer.allRightsReserved")}
         </p>
 
-        {/* Legal entity, exactly as on the Delaware Certificate of Formation */}
+        {/* Legal entity and registered address */}
         <p className="text-white/50 text-xs text-center px-4">
-          Hyper Tek 100 LLC, a Delaware limited liability company (File Number 10711847)
+          Hyper Tek 100 LLC
           <br />
           501 Silverside Road, Suite 105, Wilmington, DE 19809, USA
         </p>
@@ -92,7 +92,7 @@ function Footer() {
 
         {/* Left blue pill */}
         <div
-          className="absolute left-0 inset-y-0 w-[calc(50%-120px)]"
+          className="absolute left-0 inset-y-0 w-[calc(50%-170px)]"
           style={{
             background: "linear-gradient(90deg, rgba(0,21,84,0.95) 0%, rgba(0,42,168,0.7) 100%)",
             borderTopRightRadius: "9999px"
@@ -101,7 +101,7 @@ function Footer() {
 
         {/* Right blue pill */}
         <div
-          className="absolute right-0 inset-y-0 w-[calc(50%-120px)]"
+          className="absolute right-0 inset-y-0 w-[calc(50%-170px)]"
           style={{
             background: "linear-gradient(270deg, rgba(0,21,84,0.95) 0%, rgba(0,42,168,0.7) 100%)",
             borderTopLeftRadius: "9999px"
