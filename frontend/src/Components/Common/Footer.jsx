@@ -32,7 +32,7 @@ function Footer() {
       {/* Top divider */}
       <div className="w-full h-[1px] bg-gradient-to-r from-transparent via-blue-600/60 to-transparent" />
 
-      <div className="mx-auto max-w-[1400px] px-6 pt-10 pb-3 flex flex-col items-center gap-4">
+      <div className="mx-auto max-w-[1400px] px-6 pt-8 pb-2 flex flex-col items-center gap-2">
 
         {/* Logo + brand name + Waitlist button inline */}
         <div className="flex items-center gap-4 flex-wrap justify-center">
@@ -76,9 +76,7 @@ function Footer() {
 
         {/* Legal entity and registered address */}
         <p className="text-white/50 text-xs text-center px-4">
-          Hyper Tek 100 LLC
-          <br />
-          501 Silverside Road, Suite 105, Wilmington, DE 19809, USA
+          Hyper Tek 100 LLC, 501 Silverside Road, Suite 105, Wilmington, DE 19809, USA
         </p>
         <p className="text-white/50 text-xs text-center px-4 max-w-2xl">
           Our services are primarily intended for customers in the United States.

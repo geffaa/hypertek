@@ -13,8 +13,8 @@ const SECTION_IDS = [
   "conclusion",
 ];
 
-// The PDF still carries the pre-compliance wording. Keep the download hidden
-// until a rewritten PDF replaces frontend/public/whitepaper.pdf.
+// Keep the download hidden until a final PDF with the current wording is
+// placed at frontend/public/whitepaper.pdf (the old one was removed on purpose).
 const PDF_DOWNLOAD_ENABLED = false;
 
 function SectionHeading({ number, title }) {

@@ -148,6 +148,16 @@ export default function TermsPage() {
 
   return (
     <div className="min-h-screen text-white mt-12">
+      <style>{`
+        @media print {
+          @page { margin: 0; }
+          header, nav, footer, aside, .no-print, [class*="fixed"], [class*="sticky"], [style*="fixed"], [style*="sticky"] { display: none !important; }
+          html, body, #root, .min-h-screen { background: #060610 !important; margin: 0 !important; }
+          * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+          main { padding: 14mm 14mm !important; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+          main h1, main h2, main h3 { break-after: avoid; }
+        }
+      `}</style>
 
       {/* ── Mobile TOC toggle ── */}
       <div className="lg:hidden sticky top-[68px] z-40 px-4 py-3"
@@ -255,6 +265,14 @@ export default function TermsPage() {
           <div>
             <h1 className="font-[Goldman] text-3xl md:text-4xl font-bold text-white mb-2">{doc.label}</h1>
             <p className="text-white/30 text-sm">{t("terms.lastUpdated")}: {doc.lastUpdated}</p>
+            <button
+              type="button"
+              onClick={() => window.print()}
+              className="no-print mt-4 inline-flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-semibold text-white border border-white/20 hover:border-white/40 transition-colors"
+              style={{ background: "#002AA8" }}
+            >
+              Print this document
+            </button>
           </div>
 
           {/* Intro */}
@@ -298,7 +316,7 @@ export default function TermsPage() {
           ))}
 
           {/* Footer */}
-          <div className="flex flex-col sm:flex-row gap-4 items-center justify-center pt-8"
+          <div className="no-print flex flex-col sm:flex-row gap-4 items-center justify-center pt-8"
             style={{ borderTop: "1px solid rgba(255,255,255,0.06)" }}>
             <Link to="/"
               className="inline-flex items-center gap-2 px-8 py-3 rounded-lg font-semibold text-sm text-white transition-all duration-300 border border-white/20 hover:border-white/40 hover:bg-[#003BD4]"
